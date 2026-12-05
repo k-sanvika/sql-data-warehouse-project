@@ -28,12 +28,6 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ---
 
-## License
-
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
-
----
-
 ## About Me
 
 Hi there! I'm **Sanvika Kini**, a Computer Science graduate and aspiring Data Analyst & Data Science practitioner completing the IBM Data Science Professional Certificate. I enjoy working with SQL, Python, and data modeling to turn raw data into clear, actionable insights.
